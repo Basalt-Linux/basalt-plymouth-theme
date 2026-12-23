@@ -1,0 +1,14 @@
+Source: basalt-plymouth-theme
+Section: admin
+Priority: optional
+Maintainer: Basalt Linux
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.7.0
+Homepage: https://gitlab.com/basalt-linux
+
+Package: basalt-plymouth-theme
+Architecture: all
+Depends: ${misc:Depends}, plymouth-themes
+Description: Basalt Linux Plymouth boot theme
+ Light boot splash with the Basalt logo and a soft orange
+ glow, installed to /usr/share/plymouth/themes/basalt.
