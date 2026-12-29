@@ -2,8 +2,8 @@
 # Centered logo, soft orange glow pulsing behind it. No spinner.
 # Implements password (LUKS), question, message and normal display.
 
-Window.SetBackgroundTopColor(0.98, 0.94, 0.88);
-Window.SetBackgroundBottomColor(0.96, 0.89, 0.80);
+Window.SetBackgroundTopColor(0.15, 0.15, 0.16);
+Window.SetBackgroundBottomColor(0.15, 0.15, 0.16);
 
 screen_w = Window.GetWidth();
 screen_h = Window.GetHeight();
@@ -49,7 +49,7 @@ message_sprite = Sprite();
 message_sprite.SetPosition(0, 0, 10);
 
 fun show_text(sprite, text, y_offset) {
-    img = Image.Text(text, 0.27, 0.22, 0.19);
+    img = Image.Text(text, 1, 1, 1);
     sprite.SetImage(img);
     sprite.SetPosition(screen_w / 2 - img.GetWidth() / 2,
                        screen_h / 2 + y_offset, 10);
